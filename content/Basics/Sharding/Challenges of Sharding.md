@@ -1,6 +1,6 @@
 ---
 title: Challenges of Sharding
-draft: true
+draft: false
 tags:
   - example-tag
 ---

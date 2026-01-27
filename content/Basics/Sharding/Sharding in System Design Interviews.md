@@ -1,6 +1,6 @@
 ---
 title: Sharding in System Design Interviews
-draft: true
+draft: false
 tags:
   - sharding
 ---
